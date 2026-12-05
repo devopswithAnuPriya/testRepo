@@ -1,0 +1,12 @@
+
+# Ignore Node.js dependencies
+node_modules/
+
+# Ignore environment files
+.env
+
+# Ignore logs
+*.log
+
+# Ignore operating system files
+.DS_Store
